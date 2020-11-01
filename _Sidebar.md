@@ -1,0 +1,1 @@
+:earth_asia: [Home](https://github.com/8hk/AEK/wiki)
