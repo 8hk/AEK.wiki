@@ -9,3 +9,4 @@ I have knowledge on humanoid robots, payment-fiscal systems and telco applicatio
 
 * [Linkedin](https://www.linkedin.com/in/hasankeremocakoglu/)
 * [Github](https://github.com/8hk)
+* keremocakoglu@gmail.com
