@@ -3,3 +3,4 @@
 # :crossed_swords: [Crew](https://github.com/8hk/AEK/wiki/Crew)
 
 # :notebook: [Crew Meeting Notes](https://github.com/8hk/AEK/wiki/Crew-Meeting-Notes)
+* [Meeting #1 (01.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%231-(01.11.2020))
