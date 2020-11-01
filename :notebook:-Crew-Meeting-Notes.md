@@ -1,0 +1,1 @@
+[Meeting #1 (01.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%231-(01.11.2020))
