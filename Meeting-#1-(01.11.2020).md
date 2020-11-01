@@ -41,7 +41,7 @@ We decided to create issues by ourselves.
 |:x:| Esma Özelbaş | Customize the “issues” by Specializing Them, such as the Types and Colors of Tags |    02.11.2020 |
 |:heavy_check_mark:| Hasan Kerem Ocakoğlu | Create Meeting Template and Write Meeting #1 Notes |    02.11.2020 |
 |:heavy_check_mark:| Hasan Kerem Ocakoğlu | Study W3C Web Annotation Data Model |    02.11.2020 |
-|:x:| Hasan Kerem Ocakoğlu | Create&Customize Wiki Home Page |    02.11.2020 |
+|:heavy_check_mark:| Hasan Kerem Ocakoğlu | Create&Customize Wiki Home Page |    02.11.2020 |
 |:heavy_check_mark:| Hasan Kerem Ocakoğlu | Create&Customize Wiki Sidebar |    02.11.2020 |
 
 
