@@ -8,4 +8,4 @@ A clear and concise description of your certain preferences, limitations, and so
 
 **Additional notes**
 
-Add any other notes or screenshots about the issue.
+Add any other notes, links or screenshots about the issue.
