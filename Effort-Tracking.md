@@ -15,3 +15,8 @@
 * Duration: 0.5 hour
 * Participant: Esma
 <br/><br/>
+* Task: Issues [4](https://github.com/8hk/AEK/issues/4),[5](https://github.com/8hk/AEK/issues/5),[6](https://github.com/8hk/AEK/issues/6),[7](https://github.com/8hk/AEK/issues/7),[8](https://github.com/8hk/AEK/issues/8)
+* Type: Study & Documentation
+* Duration: 1.5 hours
+* Participant: Kerem
+<br/><br/>
