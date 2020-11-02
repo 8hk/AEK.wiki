@@ -2,7 +2,7 @@
 
 A clear and concise description of the problem.
 
-**Description**
+**Solution**
 
 A clear and concise description of your certain preferences, limitations, and so on for the solution.
 
