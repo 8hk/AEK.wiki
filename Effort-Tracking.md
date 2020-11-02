@@ -10,3 +10,8 @@
 * Duration: 1 hour
 * Participant: Aysegul
 <br/><br/>
+* Task: Issues [9](https://github.com/8hk/AEK/issues/9),[5](https://github.com/8hk/AEK/issues/5)
+* Type: Documentation
+* Duration: 0.5 hour
+* Participant: Esma
+<br/><br/>
