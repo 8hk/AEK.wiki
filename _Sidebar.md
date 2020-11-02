@@ -1,4 +1,5 @@
 # :earth_asia: [Home](https://github.com/8hk/AEK/wiki)
+* [Issue Template](https://github.com/8hk/AEK/wiki/Issue-Template)
 
 # :crossed_swords: [Crew](https://github.com/8hk/AEK/wiki/Crew)
 * [Aysegul Sari Karabiyik](https://github.com/8hk/AEK/wiki/Aysegul-Sari-Karabiyik)
