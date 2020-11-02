@@ -7,3 +7,4 @@
 
 # 🔭  [Research](https://github.com/8hk/AEK/wiki/Research)
 * [Web Annotation Data Model](https://github.com/8hk/AEK/wiki/W3C-Web-Annotation-Data-Model)
+* [Wikidata](https://github.com/8hk/AEK/wiki/Wikidata)
