@@ -59,3 +59,7 @@ Since we want output to be in the JSON format, the response of this query well b
 [Wikidata:Glossary](https://www.wikidata.org/wiki/Wikidata:Glossary)
 
 [Wikidata:API](https://www.mediawiki.org/wiki/Wikibase/API)
+
+### References:
+* https://www.mediawiki.org/w/index.php?title=Wikibase/API&action=edit&section=6
+* https://www.wikidata.org/wiki/Wikidata:Main_Page
