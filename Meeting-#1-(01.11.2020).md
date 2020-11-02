@@ -34,9 +34,9 @@ We decided to create issues by ourselves.
 |:------:|:----------:|:-------------:|:------:|
 |:heavy_check_mark:|Everyone |  Review Git as a Project Management System | 02.11.2020|
 |:heavy_check_mark:| Everyone |    Create Personal Wiki Page|   02.11.2020 |
-|:x:| Everyone |    Create Issues and Assigned Them |   02.11.2020 |
+|:heavy_check_mark:| Everyone |    Create Issues and Assigned Them |   02.11.2020 |
 |:x:| Ayşegül Sarı | Customize README.md File |    02.11.2020 |
-|:x:| Ayşegül Sarı | Study Entrez |    02.11.2020 |
+|:heavy_check_mark:| Ayşegül Sarı | Study Entrez |    02.11.2020 |
 |:heavy_check_mark:| Ayşegül Sarı | Study Wikidata |    02.11.2020 |
 |:heavy_check_mark:| Esma Özelbaş | Customize the “issues” by Specializing Them, such as the Types and Colors of Tags |    02.11.2020 |
 |:heavy_check_mark:| Hasan Kerem Ocakoğlu | Create Meeting Template and Write Meeting #1 Notes |    02.11.2020 |
