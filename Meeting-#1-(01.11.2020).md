@@ -26,6 +26,7 @@ Kerem wanted to be meeting reporter for this week. Each week the reporter will b
 We shared all task regarding our requests.
 We decided to make crew meeting every Tuesday between 19:00 to 19:30
 We decided to create issues by ourselves. 
+We also decided to use Piazza and Whatsapp as communication channels during project.
 
 
 ## Assignments 	:scroll:
@@ -35,7 +36,7 @@ We decided to create issues by ourselves.
 |:heavy_check_mark:|Everyone |  Review Git as a Project Management System | 02.11.2020|
 |:heavy_check_mark:| Everyone |    Create Personal Wiki Page|   02.11.2020 |
 |:heavy_check_mark:| Everyone |    Create Issues and Assigned Them |   02.11.2020 |
-|:x:| Ayşegül Sarı | Customize README.md File |    02.11.2020 |
+|:heavy_check_mark:| Ayşegül Sarı | Customize README.md File |    02.11.2020 |
 |:heavy_check_mark:| Ayşegül Sarı | Study Entrez |    02.11.2020 |
 |:heavy_check_mark:| Ayşegül Sarı | Study Wikidata |    02.11.2020 |
 |:heavy_check_mark:| Esma Özelbaş | Customize the “issues” by Specializing Them, such as the Types and Colors of Tags |    02.11.2020 |
