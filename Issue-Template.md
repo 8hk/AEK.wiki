@@ -1,8 +1,8 @@
-**What is the problem that requires this feature? Please describe.**
+**Issue**
 
 A clear and concise description of the problem.
 
-**Describe the solution you'd like.**
+**Description**
 
 A clear and concise description of your certain preferences, limitations, and so on for the solution.
 
