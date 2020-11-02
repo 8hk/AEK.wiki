@@ -8,14 +8,14 @@
 
 ### Attended :thumbsup:
 
-1. Ayşegül Sarı
+1. Ayşegül Sarı Karabıyık
 1. Esma Özelbaş
 1. Hasan Kerem Ocakoğlu
 
 
 ## Agenda
 1. Meeting with each other
-1. Assigning the responsibles for each task.
+1. Assigning the responsible for each task.
 1. Assigning the weekly crew meeting date and time.
 1. Determining the communication channel between group members.
 
