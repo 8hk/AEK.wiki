@@ -4,7 +4,7 @@ Wikidata is a free and open knowledge database.It can be used and modified by hu
 
 It is a central repository containing structured data that can be dynamically read and downloaded and used by projects. 
 
-Example:
+### Example:
 
 Let say we want to query information about Berlin. The query will be: 
 
@@ -38,7 +38,23 @@ The explanation of the keywords in the query:
 * languages=en means filter the results down to the English language.
 * format=json indicates JSON output, which is the recommended output format.
 
+Since we want output to be in the JSON format, the response of this query well be as follows:
 
+{
+    "entities": {
+        "Q64": {
+            "type": "item",
+            "id": "Q64",
+            "descriptions": {
+                "en": {
+                    "language": "en",
+                    "value": "capital and largest city of Germany"
+                }
+            }
+        }
+    },
+    "success": 1
+}
 
 [Wikidata:Glossary](https://www.wikidata.org/wiki/Wikidata:Glossary)
 
