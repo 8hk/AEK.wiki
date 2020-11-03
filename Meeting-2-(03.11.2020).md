@@ -28,7 +28,7 @@ We realized that we are not sure about we understand what are the requirements. 
 |:x:| Everyone |  Try to query data from Pubmed using E-Utilities (Entrez) and write down related notes to the Entrez wiki page|   06.11.2020 |
 |:x:| Everyone |  Study what is annotation and how it is done for papers and write down related notes to the related wiki page |   06.11.2020 |
 |:x:| Everyone  | Study project description and write questions for project elicitation to the related wiki page |  06.11.2020 |
-
+|:x:| Everyone  | Think about what can be our specific domain; Covid19, mental disorders, etc. |  06.11.2020 |
 
 
 
