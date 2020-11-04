@@ -1,4 +1,4 @@
-# Meeting 1
+# Meeting 2
 **Date**: 03.11.2020 && 19:00 🕐 : - 19:30 :clock130:
 
 **Location**: Google Meet :office:
