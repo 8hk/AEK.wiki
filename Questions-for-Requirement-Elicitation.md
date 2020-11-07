@@ -7,4 +7,5 @@
 - How would do the search results be represented? Lists, graphs, and so on.
 - Does system will do automatic annotation only or will user be able to do annotations manually?
 - Are we going to annotate only abstracts of the papers or the whole paper?
+- 
 
