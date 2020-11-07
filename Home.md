@@ -1,6 +1,6 @@
 # :earth_asia: [Home](https://github.com/8hk/AEK/wiki)
 * [Issue Template](https://github.com/8hk/AEK/wiki/Issue-Template)
-* [Questions for Requirement Elicitation](https://github.com/8hk/AEK/wiki/Questions-for-Requirement-Elicitation)
+* [Questions for Requirement Elicitation](https://github.com/8hk/AEK/wiki/Questions-for-Requirement-Elicitation)
 
 # :crossed_swords: [Crew](https://github.com/8hk/AEK/wiki/Crew)
 * [Aysegul Sari Karabiyik](https://github.com/8hk/AEK/wiki/Aysegul-Sari-Karabiyik)
