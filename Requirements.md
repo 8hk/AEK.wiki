@@ -2,8 +2,11 @@
 
 ## Glossary
 **Annotation:** Extra information formatted in [Web Annotation Data Model](https://www.w3.org/TR/annotation-model) associated with different sections of a PubMed article.
+
 **Ontology**
+
 **UMLS**
+
 **WikiData**
 
 ## Functional Requirements
