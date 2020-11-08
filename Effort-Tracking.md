@@ -35,6 +35,6 @@
 <br/><br/>
 * Task: Issues [10](https://github.com/8hk/AEK/issues/10),[11](https://github.com/8hk/AEK/issues/11),[12](https://github.com/8hk/AEK/issues/12)
 * Type: Study & Documentation
-* Duration: 2 hour
+* Duration: 1.5 hour
 * Participant: Aysegul
 <br/><br/>
