@@ -103,7 +103,7 @@ sample postman collection for simple Entrez api call for pubmed
 }
 ```
 We can use the following features of Entrez
-
+```
 Execute a search from database - ESearch (text searches),
 Upload UID(Unique ID) to Entrez - EPost (UID uploads),
 Download document summary or full record - ESummary (document summary downloads),
@@ -111,6 +111,7 @@ Find related data between Entrez Links - ELink (Entrez links),
 Get database statics - EInfo (database statistics),
 Searching over global Entrez - EGQuery (global query),
 Getting spelling suggestions - ESpell (spelling suggestions)
+```
 
 In addition to the ones above mentioned EFetch will also be useful in retrieving abstracts.
 
