@@ -19,6 +19,6 @@
 * [Web Annotation Data Model](https://github.com/8hk/AEK/wiki/W3C-Web-Annotation-Data-Model)
 * [Wikidata](https://github.com/8hk/AEK/wiki/Wikidata)
 * [Entrez](https://github.com/8hk/AEK/wiki/Entrez)
-* [UMLS] (https://github.com/8hk/AEK/wiki/Unified-Medical-Language-System-(UMLS))
+* [UMLS](https://github.com/8hk/AEK/wiki/Unified-Medical-Language-System-(UMLS))
 
 # ⌚ [Effort Tracking](https://github.com/8hk/AEK/wiki/Effort-Tracking)
