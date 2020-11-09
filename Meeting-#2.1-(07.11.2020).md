@@ -44,7 +44,7 @@ The reasearch results of Entrez, Annotations and UMLS will be documented into se
 |:x:| Everyone| Writing the Requirements into [Wiki](https://github.com/8hk/AEK/wiki/Requirements)|   09.11.2020 19:00|
 |:x:| Everyone| Writing the Summary of Project into Google Docs|   09.11.2020 19:00|
 |:heavy_check_mark:| Aysegul| Document Research Results into different Wiki Pages |   09.11.2020 19:00|
-|:x:| Kerem | Add Project Description into ReadMe File |   09.11.2020 19:00|
+|:heavy_check_mark:| Kerem | Add Project Description into ReadMe File |   09.11.2020 19:00|
 
 
 
