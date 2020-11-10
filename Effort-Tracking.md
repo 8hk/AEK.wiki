@@ -30,11 +30,16 @@
 <br/><br/>
 * Task: Attend meeting 2.1. [Meeting notes](https://github.com/8hk/AEK/wiki/Meeting-%232.1-(07.11.2020))
 * Type: Meeting
-* Duration: 0.5 hour
+* Duration: 1 hour
 * Participant: Aysegul,Esma,Kerem
 <br/><br/>
 * Task: Issues [10](https://github.com/8hk/AEK/issues/10),[11](https://github.com/8hk/AEK/issues/11),[12](https://github.com/8hk/AEK/issues/12)
 * Type: Study & Documentation
 * Duration: 1.5 hour
 * Participant: Aysegul
+<br/><br/>
+* Task: Issues [1](https://github.com/8hk/AEK/issues/1),[10](https://github.com/8hk/AEK/issues/10),[11](https://github.com/8hk/AEK/issues/11),[12](https://github.com/8hk/AEK/issues/12)
+* Type: Study & Documentation
+* Duration: 1.5 hour
+* Participant: Kerem
 <br/><br/>
