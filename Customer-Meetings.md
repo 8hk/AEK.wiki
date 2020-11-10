@@ -1,0 +1,1 @@
+* [Week 3](https://github.com/8hk/AEK/wiki/Meeting-%233-(09.11.2020))
