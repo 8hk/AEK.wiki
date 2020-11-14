@@ -5,6 +5,7 @@
 * [Requirements](https://github.com/8hk/AEK/wiki/Requirements)
 * [Questions for Requirement Elicitation](https://github.com/8hk/AEK/wiki/Questions-for-Requirement-Elicitation)
 * [Scenerios](https://github.com/8hk/AEK/wiki/Scenarios)
+* [Mock Ups](https://github.com/8hk/AEK/wiki/Mock-Ups)
 
 # :crossed_swords: [Crew](https://github.com/8hk/AEK/wiki/Crew)
 * [Aysegul Sari Karabiyik](https://github.com/8hk/AEK/wiki/Aysegul-Sari-Karabiyik)
@@ -15,6 +16,7 @@
 * [Meeting #1 (01.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%231-(01.11.2020))
 * [Meeting #2 (03.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%232-(03.11.2020))
    * [Meeting #2.1 (07.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%232.1-(07.11.2020))
+* [Meeting #4 (14.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%234-(14.11.2020))
 
 # 💬  [Customer Meeting Notes](https://github.com/8hk/AEK/wiki/Customer-Meetings)
 * [Meeting #3 (09.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%233-(09.11.2020))
