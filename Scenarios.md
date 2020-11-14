@@ -21,3 +21,17 @@ However he needs to find correct papers to read for his research paper. That's w
 
 The filtered result number decreased to 120 and he is more confident to find correct paper for his research now.
 He started to read the papers by clicking each one of them.
+
+
+## Scenario Three
+
+Joe learns that three different members of his family has bipolar disorder and decides to investigate and see the role genetics might play in it. But previously, he’s also heard that some people call it "manic-depressive illness" as well.
+
+He decides to use ... website in his investigation and enters three keywords in the search bar: “bipolar”, “manic-depressive” and “genetics”.
+... offers him some summary results showing how frequently these keywords are mentioned in articles together.
+
+Briefly he becomes interested in which name was used more frequently and how that’s changed over time by looking at the graphs in the summary page.
+
+Then he decides to look at the results containing “bipolar” and “genetics” together and clicks to see these results.
+
+He looks at some of the articles in the result page and learns more about the genetic factors related to this mental disorder.
