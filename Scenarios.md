@@ -14,7 +14,7 @@ Kaan is the researcher at Sabancı University specialized on Bio-psychiatry. He 
 He knows the the historical development and which institutions has more impact on the this research area.
 However he needs to find correct papers to read for his research paper. That's why, he enters .... website
 
-1. Writes "bio-psychiatry,mental,autism"
+1. He writes "bio-psychiatry,mental,autism" to the search bar
 1. 1200+ papers listed by website
 1. He filters the research time between 2000 and 2005 by time slider
 1. He filters the research instuations by choosing the instuations on the choice group
