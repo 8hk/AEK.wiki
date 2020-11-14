@@ -7,3 +7,17 @@ One day she watched the movie called "A Beautiful Mind" which is an American bio
 She entered the website called ........ She wrote down "paranoid schizophrenia" to the search bar. A list of papers are displayed in the screen. There are 7066 papers but Ece did not like the list she saw because their titles were so general like: "Paranoid schizophrenia" or "Paranoid schizophrenia, paranoid psychoses and personality disorders"
 
 Ece especially wanted to learn details about the early stages of this disorder because she felt so sad about the events that occurred in the John Nash's childhood.  She wanted to learn what are the symptoms that can be realized in the beginning of the disorder or if disorder is detected in the early stage whether is it possible to cure it entirely and so on. So she changed her query to "paranoid schizophrenia early" but no paper listed. Because systems analyze papers according to "whole match" principle and apparently there are no paper having "paranoid schizophrenia early" term. So she went back to the previous search results and tried to find an interesting paper among them.
+
+
+## Scenerio Two
+Kaan is the researcher at Sabancı University specialized on Bio-psychiatry. He has deep knowledge on biological activities on human mental order. He needs to write an important paper to submit one of the biggest conferences of Europe area. 
+He knows the the historical development and which institutions has more impact on the this research area.
+However he needs to find correct papers to read for his research paper. That's why, he enters .... website
+
+1. Writes "bio-psychiatry,mental,autism"
+1. 1200+ papers listed by website
+1. He filters the research time between 2000 and 2005 by time slider
+1. He filters the research instuations by choosing the instuations on the choice group
+
+The filtered result number decreased to 120 and he is more confident to find correct paper for his research now.
+He started to read the papers by clicking each one of them.
