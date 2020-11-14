@@ -1,0 +1,9 @@
+## Scenario One
+
+Ece is a movie fan who is affected deeply from every movie she watched. 
+
+One day she watched the movie called "A Beautiful Mind" which is an American biographical drama film based on the life of the American mathematician John Nash who has a disorder called paranoid schizophrenia. After Ece finished watching the movie, she wonders the details about the disorder and she decided to read some scientific articles about it. 
+
+She entered the website called ........ She wrote down "paranoid schizophrenia" to the search bar. A list of papers are displayed in the screen. There are 7066 papers but Ece did not like the list she saw because their titles were so general like: "Paranoid schizophrenia" or "Paranoid schizophrenia, paranoid psychoses and personality disorders"
+
+Ece especially wanted to learn details about the early stages of this disorder because she felt so sad about the events that occurred in the John Nash's childhood.  She wanted to learn what are the symptoms that can be realized in the beginning of the disorder or if disorder is detected in the early stage whether is it possible to cure it entirely and so on. So she changed her query to "paranoid schizophrenia early" but no paper listed. Because systems analyze papers according to "whole match" principle and apparently there are no paper having "paranoid schizophrenia early" term. So she went back to the previous search results and tried to find an interesting paper among them.
