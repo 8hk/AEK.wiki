@@ -1,4 +1,4 @@
-# Week 1 (02.12.2020)
+# Week 1 (02.11.2020)
 
 * Task: Attend meeting 1. [Meeting notes](https://github.com/8hk/AEK/wiki/Meeting-%231-(01.11.2020))
 * Type: Meeting
@@ -21,7 +21,7 @@
 * Participant: Kerem
 <br/><br/>
 
-# Week 2 (09.12.2020)
+# Week 2 (09.11.2020)
 
 * Task: Attend meeting 2. [Meeting notes](https://github.com/8hk/AEK/wiki/Meeting-%232-(03.11.2020))
 * Type: Meeting
@@ -42,4 +42,12 @@
 * Type: Study & Documentation
 * Duration: 1.5 hour
 * Participant: Kerem
+<br/><br/>
+
+# Week 3 (16.11.2020)
+
+* Task: Attend meeting 2. [Meeting notes](https://github.com/8hk/AEK/wiki/Meeting-%234-(14.11.2020))
+* Type: Meeting
+* Duration: 1 hour
+* Participant: Aysegul,Esma,Kerem
 <br/><br/>
