@@ -5,6 +5,7 @@
 * [Requirements](https://github.com/8hk/AEK/wiki/Requirements)
 * [Questions for Requirement Elicitation](https://github.com/8hk/AEK/wiki/Questions-for-Requirement-Elicitation)
 * [Scenerios](https://github.com/8hk/AEK/wiki/Scenarios)
+* [Mock Ups](https://github.com/8hk/AEK/wiki/Mock-Ups)
 
 # :crossed_swords: [Crew](https://github.com/8hk/AEK/wiki/Crew)
 * [Aysegul Sari Karabiyik](https://github.com/8hk/AEK/wiki/Aysegul-Sari-Karabiyik)
