@@ -46,7 +46,7 @@
 
 # Week 3 (16.11.2020)
 
-* Task: Attend meeting 2. [Meeting notes](https://github.com/8hk/AEK/wiki/Meeting-%234-(14.11.2020))
+* Task: Attend meeting 4. [Meeting notes](https://github.com/8hk/AEK/wiki/Meeting-%234-(14.11.2020))
 * Type: Meeting
 * Duration: 1 hour
 * Participant: Aysegul,Esma,Kerem
