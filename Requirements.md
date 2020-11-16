@@ -9,31 +9,31 @@
 
 **WikiData**: A central, free, open knowledge base storing structured Wikimedia data.
 
+**Search Term**: Keywords entered to the search bar.
+
 ## Functional Requirements
 ### User Requirements
 1. Search
 
-   1.1. A user shall be able to search for PubMed articles.
+   1.1. A user shall be able to search for PubMed articles in the mental disorders subdomain.
 
-      1.1.1. A user shall be able to search articles by keywords they enter to the search bar.
+        1.1.1. A user shall be able to search articles by keywords they enter to the search bar.
 
-      1.1.2. A user shall be able to see a search results summary for the search terms used before they are shown a full list of related articles.
+        1.1.2. A user shall be able to see a summary page for each of the search term or terms they had used before they are shown a full list of related articles.
 
-      1.1.3. A user shall be able to click on the search terms combinations in the summary page to see the list of related articles.
+        1.1.3. A user shall be able to click on the search terms or their combinations in the summary page to see the list of related articles.
 
-      1.1.4. A user shall be able to see the search results as a list of articles with the article title, author(s), PubMed ID and three lines of abstract for each.
+        1.1.4. A user shall be able to see the search results as a list of articles with the article title, author(s), PubMed ID and three lines of abstract for each.
       
-      1.1.5. A user shall be able to see how many of the search results belong to a year and see how that number changes over a chosen period of time.
+        1.1.5. A user shall be able to see how many of the search results belong to a year and see how that number changes over a chosen period of time.
     
-      1.1.6. A user shall be able to filter the search result articles by a period in time using start and end dates.
+        1.1.6. A user shall be able to filter the search result articles by a period in time using start and end dates.
 
-      1.1.7.  A user shall be able to filter the search result articles by author.
+        1.1.7.  A user shall be able to filter the search result articles by author.
 
-      1.1.8.  A user shall be able to filter the search result articles  by article type.
+        1.1.8.  A user shall be able to filter the search result articles  by article type.
 
-   1.2. A user shall be able to click on a search result and see the full abstract/article.
-
-   1.3. A user shall be able to search papers in the Mental Disorder subdomain.
+   1.2. A user shall be able to click on a detailed search result and see the full article.
 
    1.4 A user shall be able to see the differences between search results of search keyword combination.
 
@@ -43,21 +43,27 @@
 
    1.1. The system shall search for PubMed articles.
 
-   1.1.1. The system shall search for the keywords entered into the search bar as well as the synonyms.
+       1.1.1. The system shall search for the keywords entered into the search bar based on previous annotation.
 
-   1.1.2. The system shall find the synonyms of the keywords entered into the search bar using a medical ontology.
+   1.2. The system shall provide search results to the user.
 
-   1.2. The system shall provide a list of search results to the user.
+        1.2.1. The system shall provide a summary result page to the user.
 
-   1.2.1. Search results will consist of a list of all related articles.
+          1.2.1.1. The summary page shall present the number of articles for each search term and their combinations, along with how these numbers change year-by-year.
 
-   1.2.2. Search results will include some visualization for the number of articles published over time.
+          1.2.1.2. The summary page will include different links to detailed search results pages for each search term and their combinations.
 
-   1.2.3. Search results can be filtered by by a period in time using start and end dates.
+        1.2.2. The system shall provide a detailed search results page for each search term and their combinations.
 
-   1.2.4. Search results can be filtered by author.
+          1.2.2.1. The detailed search results page will listing all the search results along with brief information on authors, publish date and so on.
 
-   1.2.5. Search results can be filtered by article type.
+          1.2.2.2. The detailed search results page will include a graph on how the number of articles have changed year-by-year
+
+       1.2.3. Search results can be filtered by by a period in time using start and end dates.
+
+       1.2.4. Search results can be filtered by author.
+
+       1.2.5. Search results can be filtered by article type.
 
    1.3. The system shall search for articles based on their annotations.
 
@@ -71,7 +77,9 @@
 
    1.8. The system shall provide the historical progress of each result at the summary page.
 
-   1.9. The system shall provide the paper title and its cutted abstract at result page. 
+   1.9. The system shall provide the paper title and three lines of its abstract at the result page.
+
+   1.10. The system shall not separate phrases entered by the user if they are given in quotation marks.
 
 2. Annotation
 
@@ -97,9 +105,9 @@
 
    1.1. Language
 
-   1.1.1. The platform shall be in English.
+       1.1.1. The platform shall be in English.
 
-   1.1.2. The content in the platform shall be in English.
+       1.1.2. The content in the platform shall be in English.
 
    1.2. The platform shall work as a web site.
 
