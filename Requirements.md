@@ -13,26 +13,35 @@
 ### User Requirements
 1. Search
 
-   1.1. A user shall be able to search for PubMed articles in the subdomain.
+   1.1. A user shall be able to search for PubMed articles.
 
       1.1.1. A user shall be able to search articles by keywords they enter to the search bar.
 
-      1.1.2. A user shall be able to see the search results as a list of articles with the article title, author(s), PubMed ID and three lines of abstract for each.
+      1.1.2. A user shall be able to see a search results summary for the search terms used before they are shown a full list of related articles.
 
-      1.1.3. A user shall be able to see how many of the search results belong to a year and see how that number changes over a chosen period of time.
+      1.1.3. A user shall be able to click on the search terms combinations in the summary page to see the list of related articles.
 
-      1.1.4. A user shall be able to filter the search result articles by a period in time using start and end dates.
+      1.1.4. A user shall be able to see the search results as a list of articles with the article title, author(s), PubMed ID and three lines of abstract for each.
+      
+      1.1.5. A user shall be able to see how many of the search results belong to a year and see how that number changes over a chosen period of time.
+    
+      1.1.6. A user shall be able to filter the search result articles by a period in time using start and end dates.
 
-   1.2. A user shall be able to click on a search result and see the full abstract/article
+      1.1.7.  A user shall be able to filter the search result articles by author.
 
-2. Annotation
+      1.1.8.  A user shall be able to filter the search result articles  by article type.
 
-   2.1. A user shall be able to see the annotations for the articles.
+   1.2. A user shall be able to click on a search result and see the full abstract/article.
+
+   1.3. A user shall be able to search papers in the Mental Disorder subdomain.
+
+   1.4 A user shall be able to see the differences between search results of search keyword combination.
+
 
 ### System Requirements
 1. Search
 
-   1.1. The system shall search for PubMed articles in the subdomain based on their abstracts.
+   1.1. The system shall search for PubMed articles.
 
    1.1.1. The system shall search for the keywords entered into the search bar as well as the synonyms.
 
@@ -44,7 +53,25 @@
 
    1.2.2. Search results will include some visualization for the number of articles published over time.
 
+   1.2.3. Search results can be filtered by by a period in time using start and end dates.
+
+   1.2.4. Search results can be filtered by author.
+
+   1.2.5. Search results can be filtered by article type.
+
    1.3. The system shall search for articles based on their annotations.
+
+   1.4. The system shall search articles in Mental Disorder domain.
+
+   1.5. The system shall search the full article if it is available otherwise its summary or abstract. 
+
+   1.6. The system shall provide a list that shows the differences between search results of each search keyword combination as a summary page ?????
+
+   1.7. The system shall provide numerical data of each result at the summary page.
+
+   1.8. The system shall provide the historical progress of each result at the summary page.
+
+   1.9. The system shall provide the paper title and its cutted abstract at result page. 
 
 2. Annotation
 
