@@ -85,6 +85,8 @@
 
    1.10. The system shall not separate phrases entered by the user if they are given in quotation marks.
 
+   1.10. The system shall be able to retrieve additional data related with paper from Wikidata regarding the search result.
+
 2. Annotation
 
    2.1. The system shall automatically annotate X number of articles in the subdomain.
