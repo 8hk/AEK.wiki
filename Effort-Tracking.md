@@ -56,3 +56,11 @@
 * Duration: 2 hour
 * Participant: Aysegul
 <br/><br/>
+
+# Week 4 (23.11.2020)
+
+* Task: Issues [14](https://github.com/8hk/AEK/issues/17)
+* Type: Documentation
+* Duration: 0.5 hour
+* Participant: Aysegul
+<br/><br/>
