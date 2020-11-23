@@ -41,42 +41,48 @@ Search results will be listed with some detailed information as text/graph. Also
 
 ## Functional Requirements
 ### User Requirements
-1. Search
+#### Search
 
-   1.1. A user shall be able to search for PubMed articles in the mental disorders subdomain.
+   1. A user shall be able to search for PubMed articles in the mental disorders subdomain.
 
-        1.1.1. A user shall be able to search articles by keywords they enter to the search bar.
+        1.1. A user shall be able to search articles by keywords they enter to the search bar.
 
-        1.1.2. A user shall be able to create search dimensions containing single or multiple keywords.
+        1.2. A user shall be able to create search dimensions containing single or multiple keywords.
 
-2. Search Summary
+           1.2.1. A user can create a maximum of six dimensions.
 
-   2.1. A user shall be able to see a summary page for the search results.
+           1.2.2. A user can use a maximum of three keywords per dimension.
 
-        2.1.1. A user shall be able to see summary information for all combinations of the dimensions they used.
 
-   2.2. A user shall be able to see the differences between search results of search keyword combination.
+#### Search Summary
 
-   2.3. A user shall be able to click on a combination of search terms in the summary page to see the list of related articles in the search results page.
+   2. A user shall be able to see a summary page for the search results.
 
-3. Search Results
+        2.1. A user shall be able to see summary information for all combinations of keywords across dimensions. These combinations shall include maximum one keyword per dimension.
 
-   3.1. A user shall be able to see the search results as a list of articles with the article title, author(s), PubMed ID and three lines of abstract for each.
+        2.2. A user shall be able to see the number of articles, top five keywords, top three authors, and how the number of articles change over time for each combination.
 
-   3.2. A user shall be able to see how many of the search results belong to a year and see how that number changes over a chosen period of time.
+   3. A user shall be able to click on a combination of search terms in the summary page to see the list of related articles in the search results page.
+
+#### Search Results
+
+   4. A user shall be able to see the search results as a list of articles with the article title, author(s), PubMed ID and three lines of abstract for each.
+
     
-   3.3. A user shall be able to filter the search result articles by a publication date.
+   5. A user shall be able to filter the search results.
 
-   3.4.  A user shall be able to filter the search result articles by author.
+       5.1. A user shall be able to filter articles by a publication date.
 
-   3.5.  A user shall be able to filter the search result articles by article type.
+       5.2. A user shall be able to filter articles by author.
 
-   3.6. A user shall be able to click on a detailed search result and see the full article.
+       5.3. A user shall be able to filter articles by article type.
+
+   6. A user shall be able to click on a detailed search result and directed to the full article via the Entrez URL. If the full article is not available, the user will be linked to the abstract.
 
 ### System Requirements
 1. Search
 
-   1.1. The system shall search for PubMed articles.
+   1.1. The system shall search for PubMed articles in the mental disorders subdomain.
 
        1.1.1. The system shall search for the keywords and dimensions entered into the search bar based on previous annotation.
 
@@ -84,58 +90,47 @@ Search results will be listed with some detailed information as text/graph. Also
 
         1.2.1. The system shall provide a summary result page to the user.
 
-          1.2.1.1. The summary page shall present the number of articles for each search term and their combinations, along with how these numbers change year-by-year.
+          1.2.1.1. The summary page shall present the number of articles for each search term combinations, along with a graph on how these numbers change year-by-year.
 
-          1.2.1.2. The summary page will include different links to detailed search results pages for each search term and their combinations.
+          1.2.1.2. The summary page will include different links to detailed search results pages for each search term combinations.
 
-        1.2.2. The system shall provide a detailed search results page for each search term and their combinations.
+        1.2.2. The system shall provide a detailed search results page for the chosen search term combination.
 
-          1.2.2.1. The detailed search results page will listing all the search results along with brief information on authors, publish date and so on.
+          1.2.2.1. The detailed search results page will list all the search results along with brief information on authors, publish date and so on.
 
-          1.2.2.2. The detailed search results page will include a graph on how the number of articles have changed year-by-year
+       1.2.3. The system shall be able to filter search results based on chosen criteria.
 
-       1.2.3. Search results can be filtered by by a period in time using start and end dates.
+          1.2.3.1. Articles can be filtered by publication date.
 
-       1.2.4. Search results can be filtered by author.
+          1.2.3.2. Search results can be filtered by author.
 
-       1.2.5. Search results can be filtered by article type.
+          1.2.3.3. Search results can be filtered by article type.
 
    1.3. The system shall search for articles based on their annotations.
 
-   1.4. The system shall search articles in Mental Disorder domain.
+   1.4. The system shall provide a summary page listing all the keyword combinations, and for each combination: the number of articles, top authors and keywords, along with how the number of articles changed over time.
 
-   1.5. The system shall search the full article if it is available otherwise its summary or abstract. 
-
-   1.6. The system shall provide a list that shows the differences between search results of each search keyword and dimension combination as a summary page 
-
-   1.7. The system shall provide numerical data of each result at the summary page.
-
-   1.8. The system shall provide the historical progress of each result at the summary page.
-
-   1.9. The system shall provide the paper title and three lines of its abstract at the result page.
+   1.9. The system shall provide a results page for each combination listing the authors, the paper titles along with three lines of its abstract.
 
    1.10. The system shall not separate phrases entered by the user if they are given in quotation marks.
 
-   1.11. The system shall be able to retrieve additional data related with paper from Wikidata regarding the search result.
+   1.11. The system shall be able to retrieve additional data related with authors or institutions of papers from Wikidata regarding the search result.
 
 2. Annotation
 
-   2.1. The system shall automatically annotate X number of articles in the subdomain.
+   2.1. The system shall automatically annotate 50 number of articles in the subdomain.
 
-   2.2. The system shall annotate only the abstracts of the articles.
+   2.2. The system shall annotate the content of the articles. If available, all of the article will be annotated. If not, only the abstract will be annotated.
 
    2.3. The system shall annotate articles with texts.
 
-   2.4. The system shall find the synonyms of what is being annotated using a medical ontology to annotate them as well.
+   2.4. The system shall retrieve a medical ontology.
+
+   2.4. The system shall search inside all the articles for each entry of the ontology and annotate the text accordingly.
 
    2.5. The system shall use the W3C Web Annotation Data Model while annotating.
 
-
-3. Recommendation
-
-   3.1. The recommendation system shall be able to recommend the most suitable articles to users based on user search keywords with harvesting the search keywords at the ontologies.
-
-   3.2. The recommendation system shall work based on the preference of user search criteria.
+   2.6. The system shall store the annotation in a database as jsonld.
 
 
 ## Nonfunctional Requirements
@@ -162,13 +157,13 @@ Search results will be listed with some detailed information as text/graph. Also
 
    3.1. The platform shall retrieve data from Entrez.
 
-   3.2. The platform shall be able to send Y requests per second to Entrez API.
+   3.2. The platform shall be able to send 1 request per second to Entrez API.
 
 4. UMLS
 
-   4.1. The platform shall retrieve data from UMLS
+   4.1. The platform shall retrieve data from UMLS.
 
-   4.2. The platform shall be able to send Z requests per second to UMLS API.
+   4.2. The platform shall be able to send 60 requests per second to UMLS API.
 
 5. Performance
 
@@ -176,5 +171,5 @@ Search results will be listed with some detailed information as text/graph. Also
 
    5.2. The platform shall support UTF-8.
 
-   5.3. The platform should be able to respond up to Q requests per second.
+   5.3. The platform shall be able to respond up to 5 requests per second.
 
