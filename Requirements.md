@@ -1,5 +1,21 @@
 # Software Requirements Documentation
 
+## Summary
+
+Project aims to search keywords provided by user at PubMed with using Entrez API and harvest the Entrez API result with using Web Annotation Model and UMLS API to provide more reliable and intelligent search experience.
+
+Another words, the aim is to create a search engine for Mental Disorder of PubMed articles from Entrez. For the keywords used in the search, one or multiple medical ontology (UMLS) will be used to find synonyms in improving the search experience. 
+
+Before the user ever writes keywords in the search bar and starts searching, an automated annotation tool will have annotated the all the articles previously. This tool will be taking advantage of the UMLS ontology to figure out the relevant terminology used in the abstracts to annotate better as well. These annotations will be locally stored in a database with using W3C Web Annotation Data Model. When the user searches a keyword now, the system will actually be searching for the keywords in the annotations database and retrieve the articles the whole articles annotated in a relevant way.
+
+The additional information related with authors or institutions of papers will be retrieved from WikiData and retrieved data will be supplied to the user for better search experience.
+
+After user enters the keywords, the summary page that shows the bigger picture of search keywords and their dimension, will be provided to user. The user can identify what is the difference between of combination of search keyword. The extra effort that user should spent while researching will be reduced by providing the big picture.
+
+Search results will be listed with some detailed information as text/graph. Also another graph will be presented showing the number of related articles published each year. The user can filter articles for their chosen time period with a start and an end date.
+
+
+
 ## Glossary
 **Annotation:** Extra information formatted in [Web Annotation Data Model](https://www.w3.org/TR/annotation-model) associated with different sections of a PubMed article.
 
