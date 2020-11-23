@@ -15,7 +15,7 @@
 # :notebook: [Crew Meeting Notes](https://github.com/8hk/AEK/wiki/Crew-Meeting-Notes)
 * [Meeting #1 (01.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%231-(01.11.2020))
 * [Meeting #2 (03.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%232-(03.11.2020))
-* [Meeting #2.1 (07.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%232.1-(07.11.2020))
+* [Meeting #3 (07.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%232.1-(07.11.2020))
 * [Meeting #4 (14.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%234-(14.11.2020))
 * [Meeting #5 (21.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%235-(21.11.2020))
 
