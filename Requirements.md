@@ -11,6 +11,8 @@
 
 **Search Term**: Keywords entered to the search bar.
 
+**Dimension**: A group of keywords
+
 ## Functional Requirements
 ### User Requirements
 1. Search
@@ -32,6 +34,8 @@
         1.1.7.  A user shall be able to filter the search result articles by author.
 
         1.1.8.  A user shall be able to filter the search result articles  by article type.
+
+        1.1.9.  A user shall be able to assign keywords to dimensions.
 
    1.2. A user shall be able to click on a detailed search result and see the full article.
 
@@ -71,7 +75,7 @@
 
    1.5. The system shall search the full article if it is available otherwise its summary or abstract. 
 
-   1.6. The system shall provide a list that shows the differences between search results of each search keyword combination as a summary page ?????
+   1.6. The system shall provide a list that shows the differences between search results of each search keyword and dimension combination as a summary page 
 
    1.7. The system shall provide numerical data of each result at the summary page.
 
