@@ -27,9 +27,9 @@ We will go over the requirements to finalize them.
 
 |Status :heavy_check_mark: :x: | Member :ghost:|Job :hammer:|  Deadline ⏲️ |
 |:------:|:----------:|:-------------:|:------:|
-|:x:| Esma |  Create a project plan | 23.11.2020 19:00|
-|:x:| Kerem |  Update the mock-up | 23.11.2020 19:00|
-|:x:| Aysegul & Kerem |  Update the requirements | 23.11.2020 19:00|
+|:heavy_check_mark:| Esma |  Create a project plan | 23.11.2020 19:00|
+|:heavy_check_mark:| Kerem |  Update the mock-up | 23.11.2020 19:00|
+|:heavy_check_mark:| Aysegul & Kerem |  Update the requirements | 23.11.2020 19:00|
 
 
 
