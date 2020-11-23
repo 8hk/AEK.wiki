@@ -51,7 +51,9 @@ Search results will be listed with some detailed information as text/graph. Also
 
            1.2.1. A user can create a maximum of six dimensions.
 
-           1.2.2. A user can use a maximum of three keywords per dimension.
+           1.2.2. A user can use a maximum of six key phrases per dimension.
+
+           1.2.3. A user can use a maximum of three words per key phrases.
 
 
 #### Search Summary
