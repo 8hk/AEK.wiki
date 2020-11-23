@@ -53,7 +53,7 @@ Search results will be listed with some detailed information as text/graph. Also
 
    2.1. A user shall be able to see a summary page for the search results.
 
-      2.1.1. A user shall be able to see summary information for all combinations of the dimensions they used.
+        2.1.1. A user shall be able to see summary information for all combinations of the dimensions they used.
 
    2.2. A user shall be able to see the differences between search results of search keyword combination.
 
