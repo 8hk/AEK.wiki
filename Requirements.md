@@ -95,6 +95,8 @@
 
    2.4. The system shall find the synonyms of what is being annotated using a medical ontology to annotate them as well.
 
+   2.5. The system shall use the W3 Web Annotation Model while annotating.
+
 
 3. Recommendation
 
