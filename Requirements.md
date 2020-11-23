@@ -31,7 +31,7 @@ Search results will be listed with some detailed information as text/graph. Also
 
 **PubMed**: PubMed is a free full text search engine accessing primarily the MEDLINE database of references and abstracts on life sciences and biomedical topics
 
-**Articles**: The scientific documents that is written and published by individuals who have scientific knowdledge.
+**Articles**: The scientific documents that is written and published by individuals who have scientific knowledge.
 
 **Summary Page**: The page that shows the combination of numerical and graphical data related with keywords and dimensions to user.
 
@@ -47,33 +47,38 @@ Search results will be listed with some detailed information as text/graph. Also
 
         1.1.1. A user shall be able to search articles by keywords they enter to the search bar.
 
-        1.1.2. A user shall be able to see a summary page for each of the search term or terms they had used before they are shown a full list of related articles.
+        1.1.2. A user shall be able to create search dimensions containing single or multiple keywords.
 
-        1.1.3. A user shall be able to click on the search terms or their combinations in the summary page to see the list of related articles.
+2. Search Summary
 
-        1.1.4. A user shall be able to see the search results as a list of articles with the article title, author(s), PubMed ID and three lines of abstract for each.
-      
-        1.1.5. A user shall be able to see how many of the search results belong to a year and see how that number changes over a chosen period of time.
+   2.1. A user shall be able to see a summary page for the search results.
+
+      2.1.1. A user shall be able to see summary information for all combinations of the dimensions they used.
+
+   2.2. A user shall be able to see the differences between search results of search keyword combination.
+
+   2.3. A user shall be able to click on a combination of search terms in the summary page to see the list of related articles in the search results page.
+
+3. Search Results
+
+   3.1. A user shall be able to see the search results as a list of articles with the article title, author(s), PubMed ID and three lines of abstract for each.
+
+   3.2. A user shall be able to see how many of the search results belong to a year and see how that number changes over a chosen period of time.
     
-        1.1.6. A user shall be able to filter the search result articles by a period in time using start and end dates.
+   3.3. A user shall be able to filter the search result articles by a publication date.
 
-        1.1.7.  A user shall be able to filter the search result articles by author.
+   3.4.  A user shall be able to filter the search result articles by author.
 
-        1.1.8.  A user shall be able to filter the search result articles  by article type.
+   3.5.  A user shall be able to filter the search result articles by article type.
 
-        1.1.9.  A user shall be able to assign keywords to dimensions.
-
-   1.2. A user shall be able to click on a detailed search result and see the full article.
-
-   1.4 A user shall be able to see the differences between search results of search keyword combination.
-
+   3.6. A user shall be able to click on a detailed search result and see the full article.
 
 ### System Requirements
 1. Search
 
    1.1. The system shall search for PubMed articles.
 
-       1.1.1. The system shall search for the keywords entered into the search bar based on previous annotation.
+       1.1.1. The system shall search for the keywords and dimensions entered into the search bar based on previous annotation.
 
    1.2. The system shall provide search results to the user.
 
