@@ -13,6 +13,16 @@
 
 **Dimension**: A group of keywords
 
+**PubMed**: PubMed is a free full text search engine accessing primarily the MEDLINE database of references and abstracts on life sciences and biomedical topics
+
+**Articles**: The scientific documents that is written and published by individuals who have scientific knowdledge.
+
+**Summary Page**: The page that shows the combination of numerical and graphical data related with keywords and dimensions to user.
+
+**W3C**: The World Wide Web Consortium is an international community that develops open standards to ensure the long-term growth of the Web.
+
+**The Web Annotation Data Model**: The Web Annotation Data Model specification describes a structured model and format to enable annotations to be shared and reused across different hardware and software platforms. 
+
 ## Functional Requirements
 ### User Requirements
 1. Search
@@ -97,7 +107,7 @@
 
    2.4. The system shall find the synonyms of what is being annotated using a medical ontology to annotate them as well.
 
-   2.5. The system shall use the W3 Web Annotation Model while annotating.
+   2.5. The system shall use the W3C Web Annotation Data Model while annotating.
 
 
 3. Recommendation
