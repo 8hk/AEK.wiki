@@ -28,7 +28,7 @@ We have decided who will draw remaning diagrams
 |:------:|:----------:|:-------------:|:------:|
 |:heavy_check_mark:| Aysegul|  Use case diagram | 30.11.2020 19:00|
 |:heavy_check_mark:| Aysegul|  Search sequence diagram | 30.11.2020 19:00|
-|:x:| Kerem|  Filter sequence diagram | 30.11.2020 19:00|
+|:heavy_check_mark:| Kerem|  Filter sequence diagram | 30.11.2020 19:00|
 |:x:| Esma|  Class diagram review | 30.11.2020 19:00|
 |:x:| Esma|  Requirements review | 30.11.2020 19:00|
 
