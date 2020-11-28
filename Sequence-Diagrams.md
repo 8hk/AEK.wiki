@@ -1,1 +1,2 @@
 * [Search sequence diagram](https://github.com/8hk/AEK/wiki/Search-sequence-diagram)
+* [Sequence diagram for filtering results at resultpage](https://github.com/8hk/AEK/wiki/Sequence-Diagram-For-Filtering-Results-at-Result-Page)
