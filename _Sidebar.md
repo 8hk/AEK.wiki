@@ -18,6 +18,7 @@
 * [Meeting #3 (07.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%232.1-(07.11.2020))
 * [Meeting #4 (14.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%234-(14.11.2020))
 * [Meeting #5 (21.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%235-(21.11.2020))
+* [Meeting #6 (28.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%236-(28.11.2020))
 
 # 💬  [Customer Meeting Notes](https://github.com/8hk/AEK/wiki/Customer-Meetings)
 * [Meeting #3 (09.11.2020)](https://github.com/8hk/AEK/wiki/Meeting-%233-(09.11.2020))
