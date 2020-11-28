@@ -1,0 +1,1 @@
+* [Search sequence diagram](https://github.com/8hk/AEK/wiki/Search-sequence-diagram)
