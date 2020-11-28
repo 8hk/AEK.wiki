@@ -26,6 +26,7 @@ We have decided who will draw remaning diagrams
 
 |Status :heavy_check_mark: :x: | Member :ghost:|Job :hammer:|  Deadline ⏲️ |
 |:------:|:----------:|:-------------:|:------:|
+|:heavy_check_mark:| Everyone|  Creating class diagram | 30.11.2020 19:00|
 |:heavy_check_mark:| Aysegul|  Use case diagram | 30.11.2020 19:00|
 |:heavy_check_mark:| Aysegul|  Search sequence diagram | 30.11.2020 19:00|
 |:heavy_check_mark:| Kerem|  Filter sequence diagram | 30.11.2020 19:00|
