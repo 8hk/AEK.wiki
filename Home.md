@@ -7,6 +7,7 @@
 * [Scenerios](https://github.com/8hk/AEK/wiki/Scenarios)
 * [Mock Ups](https://github.com/8hk/AEK/wiki/Mock-Ups)
 * [Use Case Diagram](https://github.com/8hk/AEK/wiki/Use-Case-Diagram)
+* [Sequence Diagrams](https://github.com/8hk/AEK/wiki/Sequence-Diagrams)
 
 # :crossed_swords: [Crew](https://github.com/8hk/AEK/wiki/Crew)
 * [Aysegul Sari Karabiyik](https://github.com/8hk/AEK/wiki/Aysegul-Sari-Karabiyik)
