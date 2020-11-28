@@ -92,7 +92,7 @@
 * Duration: 1 hour
 * Participant: Aysegul
 <br/><br/>
-* Task: Issue[22](https://github.com/8hk/AEK/issues/22)
+* Task: Issue [22](https://github.com/8hk/AEK/issues/22)
 * Type: Design
 * Duration: 1 hour
 * Participant: KEREM
