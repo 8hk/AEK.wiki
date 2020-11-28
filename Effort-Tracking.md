@@ -58,9 +58,26 @@
 <br/><br/>
 
 # Week 4 (23.11.2020)
-
+* Task: Attend meeting 5. [Meeting notes](https://github.com/8hk/AEK/wiki/Meeting-%235-(21.11.2020))
+* Type: Meeting
+* Duration: 1 hour
+* Participant: Aysegul,Esma,Kerem
+<br/><br/>
 * Task: Issues [17](https://github.com/8hk/AEK/issues/17)
 * Type: Documentation
 * Duration: 0.5 hour
 * Participant: Aysegul
+<br/><br/>
+
+# Week 5 (30.11.2020)
+
+* Task: Attend meeting 6. [Meeting notes](https://github.com/8hk/AEK/wiki/Meeting-%236-(28.11.2020))
+* Type: Meeting
+* Duration: 1 hour
+* Participant: Aysegul,Esma,Kerem
+<br/><br/>
+* Task: Draw class diagram. 
+* Type: Design
+* Duration: 1 hour
+* Participant: Aysegul,Esma,Kerem
 <br/><br/>
