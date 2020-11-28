@@ -68,6 +68,12 @@
 * Duration: 0.5 hour
 * Participant: Aysegul
 <br/><br/>
+* Task: Issues [16](https://github.com/8hk/AEK/issues/17)
+* Type: Documentation
+* Duration: 0.5 hour
+* Participant: Kerem
+<br/><br/>
+
 
 # Week 5 (30.11.2020)
 
