@@ -82,7 +82,7 @@
 * Duration: 1 hour
 * Participant: Aysegul,Esma,Kerem
 <br/><br/>
-* Task: Draw class diagram. 
+* Task: Draw class diagram.  Issue [21](https://github.com/8hk/AEK/issues/21)
 * Type: Design
 * Duration: 1 hour
 * Participant: Aysegul,Esma,Kerem
@@ -91,4 +91,9 @@
 * Type: Design
 * Duration: 1 hour
 * Participant: Aysegul
+<br/><br/>
+* Task: Issue[22](https://github.com/8hk/AEK/issues/22)
+* Type: Design
+* Duration: 1 hour
+* Participant: KEREM
 <br/><br/>
