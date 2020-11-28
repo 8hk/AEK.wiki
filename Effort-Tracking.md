@@ -81,3 +81,8 @@
 * Duration: 1 hour
 * Participant: Aysegul,Esma,Kerem
 <br/><br/>
+* Task: Issues [20](https://github.com/8hk/AEK/issues/20),[22](https://github.com/8hk/AEK/issues/21)
+* Type: Design
+* Duration: 1 hour
+* Participant: Aysegul
+<br/><br/>
