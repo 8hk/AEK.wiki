@@ -1,3 +1,3 @@
 ## **Class Diagram**
 
-![Class Diagram](https://user-images.githubusercontent.com/22464721/100616346-0a564100-332a-11eb-9892-831a7acef953.png)
+![Class Diagram](https://user-images.githubusercontent.com/22464721/100639308-0fc18480-3346-11eb-96a7-44979917e09f.png)
