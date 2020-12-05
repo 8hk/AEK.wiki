@@ -119,3 +119,5 @@ Do we want to use the Entrez History server / Web Environment functionality and 
 
 ## The Entrez Databases
 There are a number of databases in this ecosystem containing information on the biomedical field. This well of information could be useful in addition to the PubMed related facilities provided. A list of these databases can be found [here](https://www.ncbi.nlm.nih.gov/books/NBK3837/).
+
+### [Information on PubMed Advanced Search](https://pubmed.ncbi.nlm.nih.gov/help/#pubmedhelp.Search_Field_Descrip)
