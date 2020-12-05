@@ -38,11 +38,11 @@ I could not make test on this API because my licence still under review by U.S. 
 General Information about Biomedical Ontologies and Controlled Vocabularies including UMLS: https://guides.lib.umich.edu/ontology/ontologies
 
 Some online ontologies and tools:
-Disease Ontology: https://disease-ontology.org
-BioPortal: https://bioportal.bioontology.org
-Ontobee: http://www.ontobee.org
-Vaccine Ontology: http://www.violinet.org/vaccineontology
-The Gene Ontology: http://geneontology.org
+- Disease Ontology: https://disease-ontology.org
+- BioPortal: https://bioportal.bioontology.org
+- Ontobee: http://www.ontobee.org
+- Vaccine Ontology: http://www.violinet.org/vaccineontology
+- The Gene Ontology: http://geneontology.org
 
 Annotations are also used in these ontologies.
 
