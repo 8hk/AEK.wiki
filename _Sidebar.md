@@ -31,5 +31,6 @@
 * [Wikidata](https://github.com/8hk/AEK/wiki/Wikidata)
 * [Entrez](https://github.com/8hk/AEK/wiki/Entrez)
 * [UMLS](https://github.com/8hk/AEK/wiki/Unified-Medical-Language-System-(UMLS))
+* [Elasticsearch](https://github.com/8hk/AEK/wiki/Elasticsearch)
 
 # ⌚ [Effort Tracking](https://github.com/8hk/AEK/wiki/Effort-Tracking)
