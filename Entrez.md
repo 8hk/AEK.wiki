@@ -116,3 +116,6 @@ Getting spelling suggestions - ESpell (spelling suggestions)
 In addition to the ones above mentioned EFetch will also be useful in retrieving abstracts.
 
 Do we want to use the Entrez History server / Web Environment functionality and how can we make use of it.... Something to think about.
+
+## The Entrez Databases
+There are a number of databases in this ecosystem containing information on the biomedical field. This well of information could be useful in addition to the PubMed related facilities provided. A list of these databases can be found [here](https://www.ncbi.nlm.nih.gov/books/NBK3837/).
