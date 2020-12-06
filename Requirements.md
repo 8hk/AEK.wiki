@@ -4,7 +4,7 @@
 
 Project aims to search keywords provided by user at PubMed with using Entrez API and harvest the Entrez API result with using Web Annotation Model and UMLS API to provide more reliable and intelligent search experience.
 
-Another words, the aim is to create a search engine for Mental Disorder of PubMed articles from Entrez. For the keywords used in the search, one or multiple medical ontology (UMLS) will be used to find synonyms in improving the search experience. 
+Another words, the aim is to create a search engine for Bipolar Disorder of PubMed articles from Entrez. For the keywords used in the search, one or multiple medical ontology (UMLS) will be used to find synonyms in improving the search experience. 
 
 Before the user ever writes keywords in the search bar and starts searching, an automated annotation tool will have annotated the all the articles previously. This tool will be taking advantage of the UMLS ontology to figure out the relevant terminology used in the abstracts to annotate better as well. These annotations will be locally stored in a database with using W3C Web Annotation Data Model. When the user searches a keyword now, the system will actually be searching for the keywords in the annotations database and retrieve the articles the whole articles annotated in a relevant way.
 
@@ -49,7 +49,7 @@ Search results will be listed with some detailed information as text/graph. Also
 ### User Requirements
 #### 1. Search
 
-    1.1. A user shall be able to search for PubMed articles in the mental disorders subdomain.
+    1.1. A user shall be able to search for PubMed articles in the bipolar disorder subdomain.
 
         1.1.1. A user shall be able to search articles by a main search query that they enter to the search bar.
 
@@ -89,7 +89,7 @@ Search results will be listed with some detailed information as text/graph. Also
 ### System Requirements
 #### 1. Search
 
-    1.1. The system shall search for PubMed articles in the mental disorders subdomain.
+    1.1. The system shall search for PubMed articles in the bipolar disorder subdomain.
 
         1.1.1. The system shall search for the main query, keywords and dimensions entered into the search bar based on previous annotation.
 
@@ -137,7 +137,7 @@ Search results will be listed with some detailed information as text/graph. Also
 
     2.4. The system shall use a medical ontology for annotation purposes.
 
-       2.4.1. The system shall query an ontology to find synonymous phrases in the mental disorder subdomain of the medical field.
+       2.4.1. The system shall query an ontology to find synonymous phrases in the bipolar disorder subdomain and other related biomedical fields.
 
        2.4.2. The system shall search the content of all the articles for each entry of the ontology and annotate the relevant parts of the text accordingly.
 
