@@ -127,7 +127,7 @@ Search results will be listed with some detailed information as text/graph. Also
 
 #### 2. Annotation
 
-    2.1. The system shall annotate 50 articles in the subdomain.
+    2.1. The system shall annotate around 50 thousand articles in the subdomain.
 
         2.1.1. The system shall periodically annotate articles so that new ones can be added to the search space over time.
 
