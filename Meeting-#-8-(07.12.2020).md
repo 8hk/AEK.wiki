@@ -18,7 +18,7 @@
 1. Discuss dockerization process
 
 
-## Meeting 7 Notes
+## Meeting 8 Notes
 We discussed the first milestone features. We decided to create simple annotator tool regarding to our class diagram. First things, we created simple request for UMLS API and BioPortal with using Postman. However we could not fetch the enough and necceseary information from UMLS API. That's why we decided to use BioPortal for further information. In fact its usage is easier than UMLS API. UMLS API has some tight rules for generating API Key.
 The annotator tool will fetch the ontologies and their synonym informations and fetch the articles to annotate them each with regarding to W3C Web Annotation Model.
 
