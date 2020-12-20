@@ -59,7 +59,9 @@ print (lower_text)
 > this is a demo text for nlp using nltk. full form of nltk is natural language toolkit
 
 
-
+## Finding Indexes
+Even though NLTK has feature to find an index of query keyword, it does not support to find multiple indexes.
+Instead after processing text for tokenization, we can use [this method](https://stackoverflow.com/a/46702020) or [this method](https://www.kite.com/python/answers/how-to-get-the-indices-of-all-occurrences-of-an-element-in-a-list-in-python) for finding the occurrences of keyword
 
 
 
