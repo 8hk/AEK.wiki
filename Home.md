@@ -43,5 +43,6 @@
 * [UMLS](https://github.com/8hk/AEK/wiki/Unified-Medical-Language-System-(UMLS))
 * [Ontologies](https://github.com/8hk/AEK/wiki/Ontologies)
 * [Elasticsearch](https://github.com/8hk/AEK/wiki/Elasticsearch)
+* [NLTK Operations](https://github.com/8hk/AEK/wiki/NLTK-Operations)
 
 # ⌚ [Effort Tracking](https://github.com/8hk/AEK/wiki/Effort-Tracking)
