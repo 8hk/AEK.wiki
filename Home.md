@@ -1,4 +1,5 @@
 # :earth_asia: [Home](https://github.com/8hk/AEK/wiki)
+* [LIVE Demo](http://ec2-54-162-160-229.compute-1.amazonaws.com:8000)
 * [Issue Template](https://github.com/8hk/AEK/wiki/Issue-Template)
 
 # :desktop_computer: [Project](https://github.com/8hk/AEK)
