@@ -2,6 +2,7 @@
 * [LIVE Demo](http://ec2-54-210-34-38.compute-1.amazonaws.com)
 * [Issue Template](https://github.com/8hk/AEK/wiki/Issue-Template)
 * [Server Setup Guide](https://github.com/8hk/AEK/wiki/Server-Setup-Guide)
+* [Annotator Tool](https://github.com/8hk/AEK/wiki/Annotator-Tool)
 
 # :desktop_computer: [Project](https://github.com/8hk/AEK)
 * [Requirements](https://github.com/8hk/AEK/wiki/Requirements)
