@@ -74,7 +74,7 @@ An annotation example:
 }
 ```
 
-These annotations can be reached at "http://ec2-54-210-34-38.compute-1.amazonaws.com:8081/db/mentisparchment_docker/annotation/" on the server machine.
+These annotations can be reached under "http://ec2-54-210-34-38.compute-1.amazonaws.com:8081/db/mentisparchment_docker/annotation/" on the server machine.
 
 For Elasticsearch, AWS Elasticsearch Service is used in order to create a server. All the articles with abstracts are processed and then indexed within this server using the Annotator Tool.
 
