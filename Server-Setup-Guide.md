@@ -28,7 +28,7 @@
 ## Create a ".env" File
 Set the following values in the ".env" file:
 - SERVER_URL="ec2-54-210-34-38.compute-1.amazonaws.com"
-- ELASTIC_SEARCH_SERVICE_URL="search-mentisparchment-6bcdasu7w3et4if2hhutn6iij4.us-east-1.es.amazonaws.com"
+- ELASTIC_SEARCH_SERVICE_URL=[AWS_ELASTICSEARCH_SERVER_URL]
 - ELASTIC_SEARCH_SERVICE_PORT=443
 - ELASTIC_SEARCH_SERVICE_USERNAME=[USERNAME]
 - ELASTIC_SEARCH_SERVICE_PASSWORD=[PASSWORD]
