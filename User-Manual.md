@@ -22,6 +22,8 @@ Relevant collections:
 - annotation
 - annotation_to_article
 
+Elasticsearch Service URL: https://search-mentisparchment-6bcdasu7w3et4if2hhutn6iij4.us-east-1.es.amazonaws.com
+
 ## VIEWS AND FEATURES
 
 ### Search View
