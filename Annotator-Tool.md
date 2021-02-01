@@ -49,3 +49,7 @@ Everyday at 00:00 GMT, the Annotator Tool automatically runs on the server machi
 This tool retrieves concept information from various BioPortal ontologies for annotation purposes.
 
 The tool downloads all classes in the listed ontologies, especially class labels and their synonyms.
+
+## Database Backup
+
+Database backup can be accessed at [this](https://github.com/8hk/AEK/tree/dev/mongo-db-export) location for the three collections used by the application. These collections are exported via the Mongo Express interface and can be imported in the same way.
