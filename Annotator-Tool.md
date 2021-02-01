@@ -49,5 +49,3 @@ Everyday at 00:00 GMT, the Annotator Tool automatically runs on the server machi
 This tool retrieves concept information from various BioPortal ontologies for annotation purposes.
 
 The tool downloads all classes in the listed ontologies, especially class labels and their synonyms.
-
-https://github.com/8hk/AEK/tree/dev/annotator_tool
