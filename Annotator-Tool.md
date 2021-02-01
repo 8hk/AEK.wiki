@@ -13,26 +13,62 @@ An annotation example:
 ```
 {
     context: 'http://www.w3.org/ns/anno.jsonld',
-    id: 0,
+    id: 10,
     type: 'Annotation',
     body: [
         {
             type: 'Choice',
-            source: 'http://purl.obolibrary.org/obo/BFO_0000034',
+            source: 'http://purl.obolibrary.org/obo/DOID_3312',
             items: [
                 {
                     type: 'TextualBody',
-                    value: 'function'
+                    value: 'bipolar disorder'
+                },
+                {
+                    type: 'TextualBody',
+                    value: 'manic bipolar i disorder'
+                },
+                {
+                    type: 'TextualBody',
+                    value: 'manic depression'
+                },
+                {
+                    type: 'TextualBody',
+                    value: 'bipolar disorder manic phase'
+                },
+                {
+                    type: 'TextualBody',
+                    value: 'manic disorder'
+                },
+                {
+                    type: 'TextualBody',
+                    value: 'depressive-manic psych.'
+                },
+                {
+                    type: 'TextualBody',
+                    value: 'mixed bipolar disorder'
+                },
+                {
+                    type: 'TextualBody',
+                    value: 'manic depressive disorder'
+                },
+                {
+                    type: 'TextualBody',
+                    value: 'bipolar depression'
+                },
+                {
+                    type: 'TextualBody',
+                    value: 'manic bipolar affective disorder'
                 }
             ]
         }
     ],
     target: {
-        id: 'ec2-54-210-34-38.compute-1.amazonaws.com/articles/33515795',
+        id: 'ec2-54-210-34-38.compute-1.amazonaws.com/articles/33508803',
         selector: {
             type: 'TextPositionSelector',
-            start: 257,
-            end: 265
+            start: 603,
+            end: 619
         }
     }
 }
