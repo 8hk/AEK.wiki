@@ -1,9 +1,10 @@
 # :earth_asia: [Home](https://github.com/8hk/AEK/wiki)
 * [Issue Template](https://github.com/8hk/AEK/wiki/Issue-Template)
 * [Server Setup Guide](https://github.com/8hk/AEK/wiki/Server-Setup-Guide)
+* [Project Plan](https://github.com/8hk/AEK/blob/dev/docs/project-plan.pdf)
+* [Milestone Reports](https://github.com/8hk/AEK/wiki/Milestone-Reports)
 * [User Manual](https://github.com/8hk/AEK/wiki/User-Manual)
 * [Annotator Tool](https://github.com/8hk/AEK/wiki/Annotator-Tool)
-* [Milestone Reports](https://github.com/8hk/AEK/wiki/Milestone-Reports)
 
 # :desktop_computer: [Project](https://github.com/8hk/AEK)
 * [Requirements](https://github.com/8hk/AEK/wiki/Requirements)
