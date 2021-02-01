@@ -42,6 +42,8 @@ For Elasticsearch, AWS Elasticsearch Service is used in order to create a server
 
 Later on the user will make requests to the application that will search within annotations in database and also make search requests to the Elasticsearch service running on the Elasticsearch server.
 
+Everyday at 00:00 GMT, the Annotator Tool automatically runs on the server machine as a cronjob to annotate new articles.
+
 ## Ontology Retriever - [DEV](https://github.com/8hk/AEK/blob/dev/annotator_tool/ontology_retriever.py)
 
 This tool retrieves concept information from various BioPortal ontologies for annotation purposes.
