@@ -3,6 +3,7 @@
 * [Server Setup Guide](https://github.com/8hk/AEK/wiki/Server-Setup-Guide)
 * [Project Plan](https://github.com/8hk/AEK/blob/dev/docs/project-plan.pdf)
 * [Milestone Reports](https://github.com/8hk/AEK/wiki/Milestone-Reports)
+* [Coverage Report](https://github.com/8hk/AEK/blob/dev/coverage_report.txt)
 * [User Manual](https://github.com/8hk/AEK/wiki/User-Manual)
 * [Annotator Tool](https://github.com/8hk/AEK/wiki/Annotator-Tool)
 
