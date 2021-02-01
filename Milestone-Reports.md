@@ -18,7 +18,7 @@ Setup infrastructure by preparing the development environment, deciding on how t
 ## Milestone 1.0
 
 Due Date: December 14st, 2020
-
+[Tag v1.0.0](https://github.com/8hk/AEK/releases/tag/v1.0.0)
 Dockerize the solution. Retrieve ontologies, annotate some articles with the concepts from these ontologies, and save these concepts to a database.
 
 - Ontology Retrieval #41
@@ -30,7 +30,7 @@ Dockerize the solution. Retrieve ontologies, annotate some articles with the con
 - List of Ontologies #40
 
 ## Milestone 2.0
-
+[Tag v2.0.0](https://github.com/8hk/AEK/releases/tag/v2.0.0)
 Due Date: December 21st, 2020
 
 - Annotator development #37
@@ -49,7 +49,7 @@ Due Date: December 21st, 2020
 ## Milestone 3.0
 
 Due Date: December 28th, 2020
-
+[Tag v3.0.0](https://github.com/8hk/AEK/releases/tag/v3.0.0)
 - Search Summary UI #49
 - PR: Summary page fe be #74
 - Store Annotations to the DB #70
@@ -63,7 +63,7 @@ Due Date: December 28th, 2020
 ## Milestone 4.0
 
 Due Date: January 4th, 2020
-
+[Tag v4.0.0](https://github.com/8hk/AEK/releases/tag/v4.0.0)
 - Summary Search Results #52
 - Summary Search Result FE & BE Integration #71
 - Summary Page Top Fields #76
@@ -73,7 +73,7 @@ Due Date: January 4th, 2020
 ## Milestone 5.0
 
 Due Date: January 11th, 2020
-
+[Tag v5.0.0](https://github.com/8hk/AEK/releases/tag/v5.0.0)
 - Full-Text Search #51
 - Search to Summary Search Page Transition #77
 - Annotator Service #39
@@ -87,7 +87,7 @@ Due Date: January 11th, 2020
 ## Milestone 6.0
 
 Due Date: January 18th, 2020
-
+[Tag v6.0.0](https://github.com/8hk/AEK/releases/tag/v6.0.0)
 - No Summary Column For 0 Articles #91
 - PR: empty result list feature commit backend #92
 - Elastic Search Not Working on Server #90
@@ -105,7 +105,7 @@ Due Date: January 18th, 2020
 ## Milestone 7.0 - Delivery
 
 Due Date: January 25th, 2020
-
+[Tag v7.0.0](https://github.com/8hk/AEK/releases/tag/v7.0.0)
 - Search and Annotation Refinement #56
 - Annotate Only the New Articles & Failures #94
 - Additional Information #55
@@ -121,7 +121,7 @@ Due Date: January 25th, 2020
 ## Milestone 8.0 - Delivery
 
 Due Date: February 1st, 2020
-
+[Tag v8.0.0](https://github.com/8hk/AEK/releases/tag/v8.0.0)
 - Final Presentation #110
 - Update Design Documentation #57
 - Licence Audit #83
