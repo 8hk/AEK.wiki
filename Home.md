@@ -7,6 +7,7 @@
 * [Server Setup Guide](https://github.com/8hk/AEK/wiki/Server-Setup-Guide)
 * [User Manual](https://github.com/8hk/AEK/wiki/User-Manual)
 * [Annotator Tool](https://github.com/8hk/AEK/wiki/Annotator-Tool)
+* [Code - "dev" Branch](https://github.com/8hk/AEK/tree/dev)
 
 # :desktop_computer: [Project](https://github.com/8hk/AEK)
 * [Requirements](https://github.com/8hk/AEK/wiki/Requirements)
