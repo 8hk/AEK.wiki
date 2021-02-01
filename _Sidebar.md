@@ -1,6 +1,7 @@
 # :earth_asia: [Home](https://github.com/8hk/AEK/wiki)
 * [Issue Template](https://github.com/8hk/AEK/wiki/Issue-Template)
 * [Server Setup Guide](https://github.com/8hk/AEK/wiki/Server-Setup-Guide)
+* [User Manual](https://github.com/8hk/AEK/wiki/User-Manual)
 * [Annotator Tool](https://github.com/8hk/AEK/wiki/Annotator-Tool)
 
 # :desktop_computer: [Project](https://github.com/8hk/AEK)
