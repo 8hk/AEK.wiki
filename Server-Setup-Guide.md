@@ -1,4 +1,4 @@
-## Connect to the Server
+## Connect to the Web Server
 - chmod 400 [PRIVATE_KEY_FILE]
 - ssh -i "[PRIVATE_KEY_FILE]" [USER]@[SERVER_URL]
 
@@ -26,7 +26,12 @@
 - git clone https://github.com/8hk/AEK.git
 
 ## Create a ".env" File
-- Set SERVER_URL in the ".env" file to the server URL.
+Set the following values in the ".env" file:
+- SERVER_URL="ec2-54-210-34-38.compute-1.amazonaws.com"
+- ELASTIC_SEARCH_SERVICE_URL="search-mentisparchment-6bcdasu7w3et4if2hhutn6iij4.us-east-1.es.amazonaws.com"
+- ELASTIC_SEARCH_SERVICE_PORT=443
+- ELASTIC_SEARCH_SERVICE_USERNAME=[USERNAME]
+- ELASTIC_SEARCH_SERVICE_PASSWORD=[PASSWORD]
 
 ## Run Application
 - docker-compose up -d
