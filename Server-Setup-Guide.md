@@ -38,3 +38,9 @@
 - docker ps
 #### Enter the Container
 - docker exec -it [CONTAINER_ID] bash
+OR
+- docker exec -it [NAME] bash
+
+(For the Django application, the container name is "djangoapp".)
+#### Save Logs
+docker-compose logs -f  -t >> mentisparchment_server.log &
