@@ -1,4 +1,4 @@
-# Annotator Tool - [DEV](https://github.com/8hk/AEK/blob/dev/annotator_tool/annotate_abstract.py)
+# Annotator Tool
 
 This tool retrieves articles from PubMed via Entrez in the Bipolar Disorder domain and then firstly annotates the articles, secondly saves the annotations and article information to the database, and lastly inserts the article information to Elasticsearch.
 
@@ -80,7 +80,7 @@ Later on the user will make requests to the application that will search within 
 
 Everyday at 00:00 GMT, the Annotator Tool automatically runs on the server machine as a cronjob to annotate new articles.
 
-## Ontology Retriever - [DEV](https://github.com/8hk/AEK/blob/dev/annotator_tool/ontology_retriever.py)
+## Ontology Retriever
 
 This tool retrieves concept information from various BioPortal ontologies for annotation purposes.
 
