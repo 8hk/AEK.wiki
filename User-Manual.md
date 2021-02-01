@@ -11,18 +11,16 @@ Wiki page: https://github.com/8hk/AEK/wiki
 Current application is running from the “server-settings” branch. This branch has the latest from the “dev” branch and some additional configuration to run on a server.
 
 ### Application URL
-Mentis Parchment application can be reached at this address.
+Mentis Parchment application can be reached at the privately shared address.
 
-URL: http://ec2-54-210-34-38.compute-1.amazonaws.com
-
-MongoDB Express Interface: http://ec2-54-210-34-38.compute-1.amazonaws.com:8081/db/mentisparchment_docker/
+MongoDB Express Interface: [SERVER_URL]:8081/db/mentisparchment_docker/
 
 Relevant collections:
 - annotated_article_ids
 - annotation
 - annotation_to_article
 
-Elasticsearch Service URL: https://search-mentisparchment-6bcdasu7w3et4if2hhutn6iij4.us-east-1.es.amazonaws.com
+Elasticsearch Service URL: https://[ELASTIC_SEARCH_SERVICE_URL]
 
 ## VIEWS AND FEATURES
 
