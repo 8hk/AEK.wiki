@@ -4,6 +4,7 @@
 * [Server Setup Guide](https://github.com/8hk/AEK/wiki/Server-Setup-Guide)
 * [User Manual](https://github.com/8hk/AEK/wiki/User-Manual)
 * [Annotator Tool](https://github.com/8hk/AEK/wiki/Annotator-Tool)
+* [Milestone Reports](https://github.com/8hk/AEK/wiki/Milestone-Reports)
 
 # :desktop_computer: [Project](https://github.com/8hk/AEK)
 * [Requirements](https://github.com/8hk/AEK/wiki/Requirements)
@@ -13,7 +14,6 @@
 * [Use Case Diagram](https://github.com/8hk/AEK/wiki/Use-Case-Diagram)
 * [Sequence Diagrams](https://github.com/8hk/AEK/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/8hk/AEK/wiki/Class-Diagram)
-* [Milestone Reports](https://github.com/8hk/AEK/wiki/Milestone-Reports)
 
 # :crossed_swords: [Crew](https://github.com/8hk/AEK/wiki/Crew)
 * [Aysegul Sari Karabiyik](https://github.com/8hk/AEK/wiki/Aysegul-Sari-Karabiyik)
