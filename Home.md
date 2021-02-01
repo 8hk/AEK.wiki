@@ -13,6 +13,7 @@
 * [Use Case Diagram](https://github.com/8hk/AEK/wiki/Use-Case-Diagram)
 * [Sequence Diagrams](https://github.com/8hk/AEK/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/8hk/AEK/wiki/Class-Diagram)
+* [Milestone Reports](https://github.com/8hk/AEK/wiki/Milestone-Reports)
 
 # :crossed_swords: [Crew](https://github.com/8hk/AEK/wiki/Crew)
 * [Aysegul Sari Karabiyik](https://github.com/8hk/AEK/wiki/Aysegul-Sari-Karabiyik)
