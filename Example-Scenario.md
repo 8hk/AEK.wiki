@@ -103,3 +103,32 @@ A user searches for "mixed bipolar disorder" which is another synonymous terms f
 The results are as follows:
 
 ![](https://raw.githubusercontent.com/8hk/AEK/dev/docs/Screenshots/query3-results.png)
+
+
+
+## Difference with Pubmed
+
+The result of queries have huge difference between our system and Pubmed.
+Our system searching the keywords from annotations and abstracts(with using Elasticsearch)
+On the other hand, Pubmed algortihm has some differences such as Pubmed uses the Mesh terms while searching the keywords
+
+"Bipolar Disorder" and "male" search results from Pubmed. We enabled the abstract option. Search results are between 2014 to 2019.
+
+![WhatsApp Image 2021-02-16 at 15 34 06](https://user-images.githubusercontent.com/39605552/108089891-1f21b580-708b-11eb-808e-fa1cb97de603.jpeg)
+
+
+**[Early-Onset Bipolar Disorder: Characteristics and Outcomes in the Clinic](https://pubmed.ncbi.nlm.nih.gov/28829159/) abstract. **
+**There is no "male" keyword in the abstract.**
+
+![WhatsApp Image 2021-02-16 at 15 34 06 (1)](https://user-images.githubusercontent.com/39605552/108089899-21840f80-708b-11eb-9e0a-4357087bc242.jpeg)
+
+**[Bipolar disorder and substance use disorders. Madrid study on the prevalence of dual disorders/pathology](https://pubmed.ncbi.nlm.nih.gov/26990267/) abstract.**
+**There is no "male" keyword in the abstract.**
+
+
+![WhatsApp Image 2021-02-16 at 15 34 06 (2)](https://user-images.githubusercontent.com/39605552/108089906-234dd300-708b-11eb-80a7-3543aef1efb6.jpeg)
+
+**The "male" keywrod comes from Mesh terms for both papers.**
+
+![WhatsApp Image 2021-02-16 at 15 35 39](https://user-images.githubusercontent.com/39605552/108089912-25179680-708b-11eb-8f85-d95a34ec0599.jpeg)
+
