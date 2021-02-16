@@ -91,3 +91,15 @@ When a user searches for articles related to "manic bipolar i disorder" in the c
 the results are really close as follows:
 
 ![](https://raw.githubusercontent.com/8hk/AEK/dev/docs/Screenshots/query2-results.png)
+
+### Scenario 3
+
+A user searches for "mixed bipolar disorder" which is another synonymous terms for bipolar disorder and search it in the context of various moods such as "joy", "anxiety", "depression".
+- Main query: "mixed bipolar disorder"
+- Dimension 1: "joy" "anxiety" "depression"
+
+![](https://raw.githubusercontent.com/8hk/AEK/dev/docs/Screenshots/query3.png)
+
+The results are as follows:
+
+![](https://raw.githubusercontent.com/8hk/AEK/dev/docs/Screenshots/query3-results.png)
