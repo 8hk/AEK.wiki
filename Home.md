@@ -1,5 +1,5 @@
 # :earth_asia: [Home](https://github.com/8hk/AEK/wiki)
-* [LIVE Demo](http://ec2-54-210-34-38.compute-1.amazonaws.com)
+
 * [Issue Template](https://github.com/8hk/AEK/wiki/Issue-Template)
 * [Project Plan](https://github.com/8hk/AEK/blob/dev/docs/project-plan.pdf)
 * [Milestone Reports](https://github.com/8hk/AEK/wiki/Milestone-Reports)
